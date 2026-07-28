@@ -192,4 +192,3 @@ It is about:
 | 🌱 Currently Learning | Spring Boot & REST APIs |
 
 ---
-Initial Profile README
